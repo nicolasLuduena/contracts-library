@@ -6,6 +6,7 @@
  * Submodules:
  *   - vesting/            Linear vesting
  *   - settings/           Protocol settings
+ *   - dao/                DAO governance (proposal, stake, vote)
  */
 
 export * from "./common";
@@ -17,3 +18,4 @@ export {
 
 export * from "./vesting";
 export * from "./settings";
+export * from "./dao";
